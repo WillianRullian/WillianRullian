@@ -1,100 +1,118 @@
-<svg width="860" height="215" viewBox="0 0 860 215" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
-  <title id="titleId">Willian Rullian — Engenharia de IA, LLMs, NLP, Ciência de Dados e Agentes</title>
-  <desc id="descId">Banner de perfil de Willian Rullian: Engenharia de IA, LLMs, NLP, Ciência de Dados e Agentes. Ciência da Computação na UESB, Residência em Software TIC 36 (1.306h), Vitória da Conquista, BA.</desc>
+<svg width="880" height="236" viewBox="0 0 880 236" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="titleId descId">
+  <title id="titleId">Willian Rullian — Engenharia de IA, LLMs, NLP, Dados e Agentes</title>
+  <desc id="descId">Banner de perfil de Willian Rullian: disponível para oportunidades em Engenharia de IA e Dados, com 1.306h na Residência em Software TIC 36, graduação em Ciência da Computação na UESB e atuação no NÓDULO.</desc>
 
   <defs>
     <clipPath id="cardClip">
-      <rect x="0.5" y="0.5" width="859" height="214" rx="12"/>
+      <rect x="0.5" y="0.5" width="879" height="235" rx="12"/>
     </clipPath>
-    <linearGradient id="accentTop" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0284C7"/>
-      <stop offset="55%" stop-color="#059669"/>
-      <stop offset="100%" stop-color="#4F46E5" stop-opacity="0.75"/>
+    <linearGradient id="accentTop" x1="0" y1="0" x2="880" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="100%" stop-color="#0369A1"/>
     </linearGradient>
-    <radialGradient id="subtleGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(745 92) rotate(90) scale(120 155)">
-      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#F6F8FA" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.9" fill="#BCC6D0"/>
+    </pattern>
   </defs>
 
   <style>
     .pill-text {
-      font: 600 11px 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
-      fill: #059669;
+      font: 600 11.5px 'JetBrains Mono', 'Cascadia Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      fill: #047857;
       letter-spacing: 0.4px;
     }
     .hero-name {
-      font: 700 36px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
-      fill: #1F2328;
-      letter-spacing: -0.5px;
+      font: 700 40px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      fill: #111827;
+      letter-spacing: -0.8px;
     }
     .hero-role {
-      font: 500 16px 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif;
-      fill: #0284C7;
+      font: 600 17.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      fill: #0F766E;
     }
-    .hero-meta {
-      font: 400 12px 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
+    .pipe-label {
+      font: 600 11px 'JetBrains Mono', 'Cascadia Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      fill: #111827;
+    }
+    .pipe-title {
+      font: 700 12px 'JetBrains Mono', 'Cascadia Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      fill: #111827;
+    }
+    .pipe-sub {
+      font: 500 10.5px 'JetBrains Mono', 'Cascadia Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
       fill: #57606A;
     }
-    .node-pulse {
-      animation: pulseOpacity 3.2s ease-in-out infinite;
+    .stat-value {
+      font: 700 14.5px 'JetBrains Mono', 'Cascadia Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      fill: #111827;
+    }
+    .stat-value-accent {
+      font: 700 14.5px 'JetBrains Mono', 'Cascadia Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      fill: #0F766E;
+    }
+    .stat-label {
+      font: 400 12.5px 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      fill: #57606A;
+    }
+    .status-dot {
+      animation: pulseOpacity 2.8s ease-in-out infinite;
     }
     @keyframes pulseOpacity {
       0%, 100% { opacity: 1; }
-      50% { opacity: 0.45; }
+      50% { opacity: 0.4; }
     }
     @media (prefers-reduced-motion: reduce) {
-      * {
+      .status-dot {
         animation: none !important;
-        transition: none !important;
       }
     }
   </style>
 
   <g clip-path="url(#cardClip)">
-    <rect x="0" y="0" width="860" height="215" fill="#F6F8FA"/>
-    <rect x="0" y="0" width="860" height="215" fill="url(#subtleGlow)"/>
-    <rect x="0" y="0" width="860" height="3" fill="url(#accentTop)"/>
-
-    <!-- Minimalist neural / agent graph motif -->
-    <g opacity="0.88">
-      <line x1="658" y1="54" x2="718" y2="38" stroke="#D0D7DE" stroke-width="1.2"/>
-      <line x1="658" y1="54" x2="712" y2="92" stroke="#0284C7" stroke-opacity="0.32" stroke-width="1.2"/>
-      <line x1="658" y1="112" x2="712" y2="92" stroke="#D0D7DE" stroke-width="1.2"/>
-      <line x1="658" y1="112" x2="724" y2="142" stroke="#D0D7DE" stroke-width="1.2"/>
-      <line x1="718" y1="38" x2="778" y2="62" stroke="#0284C7" stroke-opacity="0.38" stroke-width="1.2"/>
-      <line x1="712" y1="92" x2="778" y2="62" stroke="#059669" stroke-opacity="0.38" stroke-width="1.2"/>
-      <line x1="712" y1="92" x2="774" y2="122" stroke="#4F46E5" stroke-opacity="0.32" stroke-width="1.2"/>
-      <line x1="724" y1="142" x2="774" y2="122" stroke="#D0D7DE" stroke-width="1.2"/>
-      <line x1="778" y1="62" x2="824" y2="92" stroke="#0284C7" stroke-opacity="0.45" stroke-width="1.3"/>
-      <line x1="774" y1="122" x2="824" y2="92" stroke="#059669" stroke-opacity="0.42" stroke-width="1.3"/>
-
-      <circle cx="658" cy="54" r="3.5" fill="#FFFFFF" stroke="#57606A" stroke-width="1.4"/>
-      <circle cx="658" cy="112" r="3.5" fill="#FFFFFF" stroke="#57606A" stroke-width="1.4"/>
-      <circle cx="718" cy="38" r="4" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.5"/>
-      <circle cx="712" cy="92" r="5" fill="#FFFFFF" stroke="#059669" stroke-width="1.6"/>
-      <circle cx="724" cy="142" r="3.5" fill="#FFFFFF" stroke="#57606A" stroke-width="1.4"/>
-      <circle cx="778" cy="62" r="4.5" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.6"/>
-      <circle cx="774" cy="122" r="4.5" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.6"/>
-      <circle cx="824" cy="92" r="6" fill="#0284C7" fill-opacity="0.16" stroke="#0284C7" stroke-width="1.8"/>
-      <circle cx="824" cy="92" r="2.5" fill="#059669"/>
-    </g>
+    <rect x="0" y="0" width="880" height="236" fill="#F6F8FA"/>
+    <rect x="520" y="0" width="360" height="160" fill="url(#dotGrid)" opacity="0.35"/>
+    <rect x="0" y="0" width="880" height="3" fill="url(#accentTop)"/>
   </g>
-
-  <rect x="0.5" y="0.5" width="859" height="214" rx="12" stroke="#D0D7DE"/>
+  <rect x="0.5" y="0.5" width="879" height="235" rx="12" stroke="#D0D7DE"/>
 
   <!-- Status pill -->
-  <rect x="36" y="30" width="428" height="28" rx="14" fill="#FFFFFF" stroke="#D0D7DE"/>
-  <circle cx="52" cy="44" r="4" fill="#059669" class="node-pulse"/>
-  <text x="65" y="48" class="pill-text">ABERTO A OPORTUNIDADES · ENGENHARIA DE IA &amp; DADOS</text>
+  <rect x="36" y="26" width="356" height="28" rx="14" fill="#ECFDF5" stroke="#047857" stroke-opacity="0.3"/>
+  <circle cx="52" cy="40" r="4" fill="#047857" class="status-dot"/>
+  <text x="66" y="44" class="pill-text">DISPONÍVEL · ENGENHARIA DE IA &amp; DADOS</text>
 
   <!-- Identity & Positioning -->
-  <text x="36" y="106" class="hero-name">Willian Rullian</text>
-  <text x="36" y="138" class="hero-role">Engenharia de IA · LLMs · NLP · Ciência de Dados &amp; Agentes</text>
+  <text x="36" y="102" class="hero-name">Willian Rullian</text>
+  <text x="36" y="134" class="hero-role">Engenharia de IA · LLMs · NLP · Dados &amp; Agentes</text>
 
-  <!-- Subtle divider -->
-  <line x1="36" y1="158" x2="698" y2="158" stroke="#D0D7DE"/>
+  <!-- Mini AI Pipeline Diagram -->
+  <g>
+    <path d="M 694 51 L 705 51 Q 711 51 711 57 L 711 70 Q 711 76 717 76 L 728 76" stroke="#BCC6D0" stroke-width="1.5" fill="none"/>
+    <path d="M 694 113 L 705 113 Q 711 113 711 107 L 711 94 Q 711 88 717 88 L 728 88" stroke="#BCC6D0" stroke-width="1.5" fill="none"/>
 
-  <!-- Credentials -->
-  <text x="36" y="182" class="hero-meta">Ciência da Computação (UESB) · Residência em Software TIC 36 (1.306h) · Vitória da Conquista, BA</text>
+    <rect x="576" y="32" width="118" height="38" rx="8" fill="#FFFFFF" stroke="#BCC6D0" stroke-width="1.2"/>
+    <circle cx="590" cy="51" r="3.5" fill="#0F766E"/>
+    <text x="601" y="55" class="pipe-label">LLMs &amp; RAG</text>
+
+    <rect x="576" y="94" width="118" height="38" rx="8" fill="#FFFFFF" stroke="#BCC6D0" stroke-width="1.2"/>
+    <circle cx="590" cy="113" r="3.5" fill="#0369A1"/>
+    <text x="601" y="117" class="pipe-label">MCP · Agentes</text>
+
+    <rect x="728" y="58" width="116" height="48" rx="8" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.4"/>
+    <text x="786" y="79" text-anchor="middle" class="pipe-title">AI Systems</text>
+    <text x="786" y="96" text-anchor="middle" class="pipe-sub">Go · Python</text>
+  </g>
+
+  <!-- Telemetry strip -->
+  <line x1="36" y1="160" x2="844" y2="160" stroke="#D0D7DE"/>
+  <line x1="292" y1="172" x2="292" y2="214" stroke="#D0D7DE"/>
+  <line x1="568" y1="172" x2="568" y2="214" stroke="#D0D7DE"/>
+
+  <text x="36" y="188" class="stat-value">1.306h</text>
+  <text x="36" y="210" class="stat-label">Residência Software TIC 36</text>
+
+  <text x="312" y="188" class="stat-value">CC · UESB</text>
+  <text x="312" y="210" class="stat-label">Ciência da Computação · BA</text>
+
+  <text x="588" y="188" class="stat-value-accent">NÓDULO</text>
+  <text x="588" y="210" class="stat-label">IA Auto-hospedada · RAG 768d</text>
 </svg>
